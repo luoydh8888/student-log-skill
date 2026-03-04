@@ -1,0 +1,17 @@
+{
+  "name": "student-log-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for student log query skill",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["mcp", "log", "query"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  }
+}

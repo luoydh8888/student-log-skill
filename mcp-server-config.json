@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "student-log-server": {
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/student-log-skill/mcp-server/index.js"
+      ]
+    }
+  }
+}
